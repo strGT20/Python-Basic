@@ -17,4 +17,6 @@
 
 
 ## Program 2 - Kalkulator Statistik
+<img width="811" height="246" alt="image" src="https://github.com/user-attachments/assets/266aa4b7-0bfc-42c1-9a39-98c38c3b8b8c" />
+
 
